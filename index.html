@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucky Sunday Akpan | Personal Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="luckpicture.jpg" />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .logo {
+        font-weight: bold;
+        font-size: 1.5rem;
+        background: linear-gradient(90deg, #2563eb, #3b82f6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .floating-btn {
+        position: fixed;
+        bottom: 20px;
+        border-color: 1px solid white;
+        right: 20px;
+        z-index: 50;
+        transition: transform 0.3s ease;
+      }
+      .floating-btn:hover {
+        transform: scale(1.1);
+      }
+      /* Hamburger animation */
+      .line {
+        transition: all 0.3s ease-in-out;
+      }
+      .open .line1 {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+      .open .line2 {
+        opacity: 0;
+      }
+      .open .line3 {
+        transform: rotate(-45deg) translate(6px, -6px);
+      }
+
+      /* Slide-down menu animation */
+      #menu {
+        max-height: 0px;
+        overflow: hidden;
+        transition: max-height 0.6s ease-in-out;
+      }
+      #menu.show {
+        max-height: 800px; /* large enough to reveal links */
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16"
+      >
+        <!-- Logo -->
+        <a
+          href="#"
+          class="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-600"
+        >
+          LSA
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex space-x-6">
+          <a href="#about" class="hover:text-blue-600">About</a>
+          <a href="#skills" class="hover:text-blue-600">Skills</a>
+          <a href="#portfolio" class="hover:text-blue-600">Portfolio</a>
+          <a href="#ebooks" class="hover:text-blue-600">Ebooks</a>
+          <a href="#contact" class="hover:text-blue-600">Contact</a>
+          <a
+            href="https://selar.co/LuckySunday"
+            target="_blank"
+            class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+            >Buy Ebook</a
+          >
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button
+          id="menu-btn"
+          class="md:hidden flex flex-col space-y-1 focus:outline-none"
+        >
+          <span class="line line1 block w-6 h-0.5 bg-gray-800"></span>
+          <span class="line line2 block w-6 h-0.5 bg-gray-800"></span>
+          <span class="line line3 block w-6 h-0.5 bg-gray-800"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Nav Links -->
+      <div
+        id="menu"
+        class="md:hidden flex-col space-y-4 px-6 py-4 bg-white shadow-md items-center"
+      >
+        <a href="#about" class="block hover:text-blue-600">About</a>
+        <a href="#skills" class="block hover:text-blue-600">Skills</a>
+        <a href="#portfolio" class="block hover:text-blue-600">Portfolio</a>
+        <a href="#ebooks" class="block hover:text-blue-600">Ebooks</a>
+        <a href="#contact" class="block hover:text-blue-600">Contact</a>
+        <a
+          href="https://selar.com/LuckySunday"
+          target="_blank"
+          class="block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 text-center"
+          >Buy Ebook</a
+        >
+      </div>
+    </nav>
+
+    <!-- Floating Buy Ebook Button -->
+    <a
+      href="https://selar.co/LuckySunday"
+      target="_blank"
+      class="floating-btn bg-blue-600 text-white px-4 py-3 rounded-full shadow-lg hover:bg-blue-700 border-[2px] border-white"
+      >Buy Ebook</a
+    >
+
+    <!-- Hero Section -->
+    <section
+      class="pt-24 bg-gradient-to-r from-blue-500 to-blue-300 text-white"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 py-20 flex flex-col md:flex-row items-center"
+      >
+        <div class="md:w-1/2 flex justify-center">
+          <img
+            src="luckpicture.jpg"
+            alt="Lucky Sunday Akpan"
+            class="w-72 h-72 rounded-full shadow-lg object-cover"
+          />
+        </div>
+        <div class="md:w-1/2 mb-10 md:mb-0">
+          <h1 class="text-4xl md:text-5xl font-bold mb-4">
+            Hi, I'm Lucky Sunday Akpan
+          </h1>
+          <p class="text-lg md:text-xl mb-6">
+            Mechanical Engineer | Web Developer | Author | Innovator
+          </p>
+          <a
+            href="#contact"
+            class="bg-white text-blue-600 font-semibold px-6 py-3 rounded shadow hover:bg-gray-100"
+            >Get in Touch</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Other sections remain unchanged... -->
+    <!-- About Section -->
+    <section
+      id="about"
+      class="max-w-7xl mx-auto px-4 py-20 flex flex-col items-center"
+    >
+      <h2 class="text-3xl font-bold text-center mb-10 w-full">About Me</h2>
+
+      <div class="md:flex md:gap-10 items-center w-full">
+        <div class="md:w-1/2 mb-8 md:mb-0">
+          <p class="mb-4">
+            I’m a versatile professional from Etim Ekpo LGA, Akwa Ibom State. I
+            hold a
+            <strong>Higher National Diploma in Mechanical Engineering</strong>
+            from Federal Polytechnic Nekede, Imo State, and I have built my
+            career on a unique blend of engineering expertise, digital
+            innovation, and hands-on technical skills.
+          </p>
+          <p class="mb-4">
+            I gained practical experience during my
+            <strong
+              >internship at Nnamdi Construction Company in Aba, Abia
+              State</strong
+            >, where I worked on real-world engineering projects, honing my
+            skills in plant maintenance, CAD design, and problem-solving.
+          </p>
+          <p>
+            I’m passionate about creating innovative solutions that combine
+            engineering knowledge, web development skills, and digital content
+            creation.
+          </p>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <img
+            src="luckpicture.jpg"
+            alt="About Lucky"
+            class="w-64 h-64 rounded shadow-lg object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-gray-100 py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Skills</h2>
+        <div class="grid md:grid-cols-2 gap-10">
+          <div>
+            <h3 class="text-xl font-semibold mb-4">
+              Engineering & Technical Skills
+            </h3>
+            <ul class="list-disc list-inside space-y-2">
+              <li>CAD Design</li>
+              <li>Plant Maintenance</li>
+              <li>Graphics Design</li>
+              <li>Artificial Intelligence (AI)</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold mb-4">Web Development Skills</h3>
+            <ul class="list-disc list-inside space-y-2">
+              <li>HTML5 & CSS3</li>
+              <li>JavaScript (ES6+) & React.js</li>
+              <li>Tailwind CSS & Responsive Design</li>
+              <li>Git & GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="max-w-7xl mx-auto px-4 py-20">
+      <h2 class="text-3xl font-bold text-center mb-10">Portfolio</h2>
+      <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project 1 -->
+        <div
+          class="bg-white shadow rounded overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl"
+        >
+          <a href="https://github.com/LuckySunday-git" target="_blank">
+            <img
+              src="webdev project.png"
+              alt="Web Development Project"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4">
+              <h3 class="font-semibold mb-2">Web Development Project</h3>
+              <p class="text-gray-600 mb-2">
+                Responsive web app built with React.js and Tailwind CSS.
+              </p>
+              <span
+                class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded"
+                >React.js</span
+              >
+              <span
+                class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded ml-1"
+                >Tailwind CSS</span
+              >
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 2 -->
+        <div
+          class="bg-white shadow rounded overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl"
+        >
+          <a href="https://github.com/username/project2" target="_blank">
+            <img
+              src="CADimage.png"
+              alt="CAD Design Project"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4">
+              <h3 class="font-semibold mb-2">CAD Design</h3>
+              <p class="text-gray-600 mb-2">
+                Mechanical system design and simulation using CAD software.
+              </p>
+              <span
+                class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded"
+                >CAD</span
+              >
+              <span
+                class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded ml-1"
+                >Mechanical</span
+              >
+            </div>
+          </a>
+        </div>
+
+        <!-- Project 3 -->
+        <div
+          class="bg-white shadow rounded overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl"
+        >
+          <a href="https://github.com/username/project3" target="_blank">
+            <img
+              src="graphic design2.jpg"
+              alt="AI & Graphics Design"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-4">
+              <h3 class="font-semibold mb-2">AI & Graphics Design</h3>
+              <p class="text-gray-600 mb-2">
+                Artificial Intelligence app integrated with graphics and
+                visualization.
+              </p>
+              <span
+                class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded"
+                >AI</span
+              >
+              <span
+                class="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded ml-1"
+                >Graphics</span
+              >
+            </div>
+          </a>
+        </div>
+
+        <!-- Add more projects here following the same structure -->
+      </div>
+    </section>
+
+    <!-- Ebooks Section -->
+    <section id="ebooks" class="bg-gray-100 py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Ebooks</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white shadow rounded p-6">
+            <h3 class="font-semibold mb-2">How to Publish Book on Amazon</h3>
+            <p>
+              Learn the complete step-by-step process to publish your book on
+              Amazon and start earning.
+            </p>
+            <a
+              href="https://selar.co/LuckySunday"
+              target="_blank"
+              class="mt-4 inline-block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+              >Buy Now</a
+            >
+          </div>
+          <div class="bg-white shadow rounded p-6">
+            <h3 class="font-semibold mb-2">Other Ebooks</h3>
+            <p>
+              I have authored multiple ebooks on digital publishing, online
+              marketing, and entrepreneurship. More coming soon!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 py-20">
+      <h2 class="text-3xl font-bold text-center mb-10">Contact Me</h2>
+      <div class="max-w-2xl mx-auto bg-white shadow rounded p-8">
+        <form class="space-y-6">
+          <div>
+            <label class="block mb-2 font-semibold">Name</label>
+            <input
+              type="text"
+              class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              placeholder="Your Name"
+            />
+          </div>
+          <div>
+            <label class="block mb-2 font-semibold">Email</label>
+            <input
+              type="email"
+              class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              placeholder="you@example.com"
+            />
+          </div>
+          <div>
+            <label class="block mb-2 font-semibold">Message</label>
+            <textarea
+              class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              rows="5"
+              placeholder="Your message..."
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="bg-blue-600 text-white px-6 py-3 rounded hover:bg-blue-700"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white py-10 mt-10">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="mb-4">&copy; 2025 Lucky Sunday Akpan. All rights reserved.</p>
+        <div class="flex justify-center space-x-6 mb-4">
+          <a
+            href="https://facebook.com/Luckysunday.750"
+            target="_blank"
+            class="hover:text-gray-200"
+            >Facebook</a
+          >
+          <a
+            href="https://linkedin.com/in/luckysunday"
+            target="_blank"
+            class="hover:text-gray-200"
+            >LinkedIn</a
+          >
+          <a
+            href="https://github.com/LuckySunday-git"
+            target="_blank"
+            class="hover:text-gray-200"
+            >GitHub</a
+          >
+        </div>
+        <p>Designed & Developed by Lucky Sunday Akpan</p>
+      </div>
+    </footer>
+    <!-- Script for toggle -->
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("menu");
+
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("open"); // animate icon
+        menu.classList.toggle("show"); // slide open/close
+      });
+
+      // Hide menu when any link is clicked (on mobile)
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (menu.classList.toggle("show")) {
+            btn.textContent = btn;
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
